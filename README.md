@@ -49,7 +49,9 @@ OpenIDEA 插件是**沙箱化的 WebAssembly 组件**（WASI preview 2），用 
 
 <sub>页面在 Chromium 中用桩 bridge 渲染（亮色主题）；深色见 [clone-source-dark.png](docs/img/clone-source-dark.png)，无令牌时的状态见 [clone-source-error.png](docs/img/clone-source-error.png)。</sub>
 
-这一项来自插件 API 1.15 的 `[[contributes.cloneSources]]`：页面（`clone/index.html`）跑在沙箱 frame 里，没有网络，只通过 `openidea.postMessage` 向插件要数据，选中后把地址交回对话框。**因此 1.1.0 需要 OpenIDEA 的插件 API 1.15**；更早的 IDE 请装 1.0.3。
+这一项来自插件 API **1.21** 的 `[[contributes.cloneSources]]`：页面（`clone/index.html`）跑在沙箱 frame 里，没有网络，只通过 `openidea.postMessage` 向插件要数据，选中后把地址交回对话框。
+
+**1.1.3 需要带插件 API 1.21 的 IDE**（0.1.57 及更早还没有这个点位，装上后只会显示警告并跳过）；更早的 IDE 请装 1.0.3，仓库面板与命令都还在。
 
 ### 与 IDE 的其它集成
 

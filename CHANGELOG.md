@@ -3,6 +3,15 @@
 All notable changes to the Gitee plugin. Versions follow [Semantic Versioning](https://semver.org/):
 a new feature bumps the minor version, a fix the patch version.
 
+## 1.1.3
+
+### Changed
+
+- `engines.openidea = "^1.21"`: clone sources shipped in plugin API 1.21, so the
+  requirement moves from the 1.15 draft this was written against. The wasm still
+  targets API 1.14 (the point needs no host function); on a 1.20 IDE the plugin
+  installs and the source is skipped with a warning.
+
 ## 1.1.2
 
 ### Changed
